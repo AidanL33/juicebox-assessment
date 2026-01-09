@@ -1,0 +1,291 @@
+.tutorial {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1e1f25, #0b0c10);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header */
+.tutorial_header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.tutorial_logo {
+  color: white;
+  font-size: 35px;
+  font-weight: 400;
+  font-family: var(--font-logo);
+}
+
+.tutorial_icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+}
+
+/* Lottie */
+.lottie-hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  will-change: transform;
+}
+
+/* Visual placeholder */
+.tutorial_visual {
+  width: 200px;
+  height: 200px;
+  margin-bottom: 32px;
+}
+
+/* Swiper */
+.tutorial_swiper {
+  width: 100%;
+  flex: 1;
+  position: relative;
+  /* reserve space at bottom for pagination + CTA */
+  padding-bottom: 220px;
+}
+
+.tutorial_content {
+  text-align: center;
+  padding: 0 12px;
+}
+
+.tutorial_content p {
+  font-family: var(--font-content);
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: white;
+  text-align: center;
+}
+
+.highlight {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.muted {
+  opacity: 0.6;
+}
+
+/* Buttons */
+.tutorial_cta {
+  margin-top: 32px;
+  width: 320px;
+  max-width: 100%;
+  padding: 14px;
+  border-radius: 20px;
+  font-weight: 500;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 24px;
+  z-index: 5;
+}
+
+/* Ensure slide content has extra bottom padding so it doesn't collide with absolute CTA */
+.tutorial_content {
+  text-align: center;
+  padding: 0 12px;
+  padding-bottom: 120px;
+}
+
+.tutorial_cta.outline {
+  background: transparent;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+}
+
+.tutorial_cta.solid {
+  background: white;
+  color: black;
+}
+
+/* Pagination */
+.swiper-pagination-bullet {
+  background: #555;
+  opacity: 1;
+}
+
+.swiper-pagination-bullet.swiper-pagination-bullet-active {
+  background: #b488f2 !important;
+}
+
+.swiper-pagination {
+  order: -1;
+  margin-bottom: 24px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 80px; /* sits above CTA */
+  display: flex;
+  justify-content: center;
+  z-index: 4;
+}
+
+/* text animation */
+.text-highlight-active {
+  color: white;
+  position: relative;
+}
+
+.text-highlight-inactive {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.tutorial_content p {
+  font-family: var(--font-content);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: white;
+  text-align: center;
+  transition: color 0.05s ease-out;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .tutorial {
+    padding: 20px;
+  }
+
+  .tutorial_header {
+    margin-bottom: 28px;
+  }
+
+  .tutorial_logo {
+    font-size: 28px;
+  }
+
+  .tutorial_icon {
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+  }
+
+  .tutorial_visual {
+    width: 160px;
+    height: 160px;
+    margin-bottom: 28px;
+  }
+
+  .tutorial_content {
+    margin-bottom: 16px;
+  }
+
+  .tutorial_content p {
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+  }
+
+  .tutorial_cta {
+    margin-top: 28px;
+    padding: 13px;
+    font-size: 14px;
+    /* stack CTA normally on tablets */
+    position: static;
+    transform: none;
+    bottom: auto;
+    left: auto;
+    width: 100%;
+    max-width: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .tutorial {
+    padding: 20px;
+  }
+
+  .tutorial_header {
+    margin-bottom: 32px;
+  }
+
+  .tutorial_logo {
+    font-size: 22px;
+  }
+
+  .tutorial_icon {
+    width: 28px;
+    height: 28px;
+    font-size: 16px;
+  }
+
+  .tutorial_visual {
+    width: 140px;
+    height: 140px;
+    margin-bottom: 32px;
+  }
+
+  .tutorial_content {
+    padding: 0 16px;
+    margin-bottom: 20px;
+  }
+
+  .tutorial_content p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 16px;
+  }
+
+  .tutorial_cta {
+    margin-top: 28px;
+    padding: 16px 20px;
+    font-size: 13px;
+    border-radius: 16px;
+    width: 100%;
+    position: static;
+    transform: none;
+    bottom: auto;
+    left: auto;
+    max-width: none;
+  }
+}
+
+@media (max-width: 360px) {
+  .tutorial {
+    padding: 16px;
+  }
+
+  .tutorial_logo {
+    font-size: 20px;
+    margin-bottom: 12px;
+  }
+
+  .tutorial_visual {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 24px;
+  }
+
+  .tutorial_content {
+    margin-bottom: 16px;
+  }
+
+  .tutorial_content p {
+    font-size: 16px;
+    margin-bottom: 12px;
+    line-height: 1.4;
+  }
+
+  .tutorial_cta {
+    margin-top: 24px;
+    width: 100%;
+    position: static;
+    transform: none;
+    bottom: auto;
+    left: auto;
+  }
+}

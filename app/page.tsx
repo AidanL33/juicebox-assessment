@@ -1,66 +1,54 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+"use client";
+import { useRouter } from "next/navigation";
+import animationData from "@/public/lottie/JB2G_JAI.json";
+import LottiePlayer from "@/components/animations/LottiePlayer";
+
+import gsap from "gsap";
 
 export default function Home() {
+  const router = useRouter();
+
+  const handleStart = () => {
+    gsap.to(".lottie-hero", {
+      scale: 0.6,
+      y: -80,
+      opacity: 0,
+      duration: 0.6,
+      ease: "power3.inOut",
+      onComplete: () => {
+        router.push("/tutorial");
+      },
+    });
+  };
+
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.tsx file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+    <main className="home">
+      <header className="home_header home-animate">
+        <span className="home_logo">juicebox</span>
+      </header>
+
+      <section className="home_content">
+        <div className="home_visual-wrapper home-animate">
+          <div className="home_lottie-gradient" />
+          <div className="home_visual">
+            <LottiePlayer
+              animationData={animationData}
+              size={300}
+              className="lottie-hero"
             />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+          </div>
         </div>
-      </main>
-    </div>
+
+        <h1 className="home_title">
+          Compare your thoughts on{" "}
+          <span className="home_gradient">technology</span> with current
+          industry opinions.
+        </h1>
+
+        <button className="home_cta" onClick={handleStart}>
+          Get a reality check
+        </button>
+      </section>
+    </main>
   );
 }

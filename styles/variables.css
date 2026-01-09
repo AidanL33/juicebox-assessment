@@ -1,0 +1,31 @@
+:root {
+  /* Colors */
+  --bg-main: radial-gradient(circle at top, #1b1f2a 0%, #0b0d12 60%);
+
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.6);
+
+  --accent: #cfa7ff;
+  --border-soft: rgba(255, 255, 255, 0.15);
+
+  /* Buttons */
+  --button-bg: #ffffff;
+  --button-text: #000000;
+  --button-outline: rgba(255, 255, 255, 0.4);
+
+  /* Radius */
+  --radius-xl: 28px;
+  --radius-lg: 20px;
+
+  /* Spacing */
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 20px;
+  --space-lg: 32px;
+  --space-xl: 48px;
+
+  /* Fonts */
+  --font-button: var(--font-ui); /* sohne ex */
+  --font-logo: var(--font-logo); /* sohne dr */
+  --font-content: var(--font-content); /* bagoss */
+}
