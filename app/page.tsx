@@ -23,6 +23,7 @@ export default function Home() {
   };
 
   useEffect(() => {
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
     gsap.utils.toArray(".float-item").forEach((item: any, i) => {
       gsap.to(item, {
         y: () => gsap.utils.random(-12, 12),
