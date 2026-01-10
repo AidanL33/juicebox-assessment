@@ -48,7 +48,7 @@ export default function Home() {
           <div className="home_visual">
             <LottiePlayer
               animationData={animationData}
-              size={300}
+              size={800}
               className="lottie-hero"
             />
 
