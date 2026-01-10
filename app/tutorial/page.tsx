@@ -43,7 +43,7 @@ export default function TutorialPage() {
         <button className="tutorial_icon" onClick={handleBack}>
           ←
         </button>
-        <div className="tutorial_logo">juicebox</div>
+        <span className="tutorial_logo">juicebox</span>
         <button className="tutorial_icon" onClick={handleRefresh}>
           ↻
         </button>
@@ -77,13 +77,13 @@ export default function TutorialPage() {
                 duration={10000}
               />
             </p>
-            <button
-              className="tutorial_cta outline"
-              onClick={() => swiperRef.current?.slideNext()}
-            >
-              Continue
-            </button>
           </div>
+          <button
+            className="tutorial_cta outline"
+            onClick={() => swiperRef.current?.slideNext()}
+          >
+            Continue
+          </button>
         </SwiperSlide>
 
         {/* Step 2 */}
@@ -96,13 +96,14 @@ export default function TutorialPage() {
                 duration={10000}
               />
             </p>
-            <button
-              className="tutorial_cta outline"
-              onClick={() => swiperRef.current?.slideNext()}
-            >
-              Continue
-            </button>
           </div>
+
+          <button
+            className="tutorial_cta outline"
+            onClick={() => swiperRef.current?.slideNext()}
+          >
+            Continue
+          </button>
         </SwiperSlide>
 
         {/* Step 3 */}

@@ -8,24 +8,17 @@
 }
 
 /* Header */
-.tutorial_header {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 24px;
-}
-
-.tutorial_logo {
-  color: white;
-  font-size: 35px;
-  font-weight: 400;
+.tutorial_header .tutorial_logo {
   font-family: var(--font-logo);
+  font-size: 48px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #fafafa;
 }
 
 .tutorial_icon {
   width: 36px;
-  height: 36px;
+  height: auto;
   border-radius: 50%;
   border: none;
   background: rgba(255, 255, 255, 0.08);
@@ -40,11 +33,13 @@
   will-change: transform;
 }
 
-/* Visual placeholder */
 .tutorial_visual {
   width: 200px;
   height: 200px;
-  margin-bottom: 32px;
+  margin: 0 auto 32px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 /* Swiper */
@@ -124,8 +119,9 @@
 
 .swiper-pagination {
   order: -1;
+  margin-top: 32px;
   margin-bottom: 24px;
-  position: absolute;
+  position: static;
   left: 0;
   right: 0;
   bottom: 80px; /* sits above CTA */
@@ -155,16 +151,72 @@
 }
 
 /* Responsive Design */
+@media (min-width: 1024px) {
+  .tutorial {
+    padding: 48px 64px;
+    align-items: center;
+  }
+
+  .tutorial_header {
+    margin-bottom: 48px;
+  }
+
+  .tutorial_logo {
+    font-size: 48px;
+  }
+
+  .tutorial_visual {
+    width: 240px;
+    height: 240px;
+    margin-bottom: 48px;
+  }
+
+  .tutorial_content {
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  .tutorial_content p {
+    font-size: 30px;
+  }
+
+  .tutorial_cta {
+    position: static;
+    left: auto;
+    bottom: auto;
+    transform: none;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 32px;
+    display: block;
+    width: 600px;
+    height: 60px;
+    font-size: 18px;
+    border-radius: 20px;
+  }
+
+  .tutorial_swiper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .swiper-pagination {
+    position: absolute;
+    bottom: 80px;
+    margin-top: 32px;
+    margin-bottom: 100px;
+  }
+}
+
 @media (max-width: 768px) {
   .tutorial {
     padding: 20px;
   }
 
-  .tutorial_header {
-    margin-bottom: 28px;
-  }
-
-  .tutorial_logo {
+  .tutorial_header .tutorial_logo {
     font-size: 28px;
   }
 
@@ -194,7 +246,6 @@
     margin-top: 28px;
     padding: 13px;
     font-size: 14px;
-    /* stack CTA normally on tablets */
     position: static;
     transform: none;
     bottom: auto;
@@ -213,8 +264,8 @@
     margin-bottom: 32px;
   }
 
-  .tutorial_logo {
-    font-size: 22px;
+  .tutorial_header .tutorial_logo {
+    font-size: 36px;
   }
 
   .tutorial_icon {
@@ -241,7 +292,7 @@
   }
 
   .tutorial_cta {
-    margin-top: 28px;
+    margin-top: 170px;
     padding: 16px 20px;
     font-size: 13px;
     border-radius: 16px;
@@ -251,6 +302,14 @@
     bottom: auto;
     left: auto;
     max-width: none;
+    border-radius: 20px;
+  }
+
+  .swiper-pagination {
+    position: absolute;
+    /* bottom: 80px; */
+    margin-top: 32px;
+    margin-bottom: 150px;
   }
 }
 
@@ -259,10 +318,10 @@
     padding: 16px;
   }
 
-  .tutorial_logo {
+  /* .tutorial_logo {
     font-size: 20px;
     margin-bottom: 12px;
-  }
+  } */
 
   .tutorial_visual {
     width: 120px;

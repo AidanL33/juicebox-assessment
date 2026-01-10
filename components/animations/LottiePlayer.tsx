@@ -10,14 +10,18 @@ type Props = {
 
 export default function LottiePlayer({
   animationData,
-  size = 200,
-  className,
-}: Props) {
+}: // size = 200,
+// className,
+Props) {
   return (
     <div
-      className={className}
+      // className={className}
       aria-hidden="true"
-      style={{ width: size, height: size }}
+      style={{
+        display: "flex",
+        justifyContent: "center",
+        alignItems: "center",
+      }}
     >
       <Lottie
         animationData={animationData}
