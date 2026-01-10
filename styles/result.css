@@ -17,11 +17,50 @@
 }
 
 .result_visual {
-  margin-bottom: var(--space-lg);
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 24px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .result p {
   font-size: 18px;
   margin-bottom: var(--space-md);
   color: white;
+}
+
+.result_cta {
+  /* margin-top: 32px; */
+  width: 320px;
+  max-width: 100%;
+  padding: 14px;
+  border-radius: 20px;
+  font-weight: 500;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 24px;
+  z-index: 5;
+  width: 600px;
+  height: 60px;
+  font-size: 18px;
+}
+
+.result_cta.solid {
+  background: white;
+  color: black;
+}
+
+@media (min-width: 1024px) {
+  .result_visual {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 40px;
+  }
+
+  .result p {
+    font-size: 26px;
+  }
 }

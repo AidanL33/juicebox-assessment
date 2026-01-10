@@ -54,14 +54,24 @@ export default function FormPage() {
         <div />
       </header>
 
-      <div className="form_visual">
-        <LottiePlayer animationData={animationData} size={48} />
+      {/* MAIN CONTENT */}
+      <div className="form_content">
+        <div className="form_visual">
+          <LottiePlayer animationData={animationData} />
+        </div>
+
+        {step === 1 && (
+          <p>Let’s start with the basics. Type in your first name.</p>
+        )}
+
+        {step === 2 && (
+          <p>How should we contact you? Type in your email address.</p>
+        )}
       </div>
 
-      {step === 1 && (
-        <>
-          <p>Let’s start with the basics. Type in your first name.</p>
-
+      {/* STICKY INPUT */}
+      <div className="form_input">
+        {step === 1 && (
           <TextInput
             placeholder="First name"
             value={data.firstName}
@@ -72,13 +82,9 @@ export default function FormPage() {
             onSubmit={next}
             isDisabled={!isStep1Valid}
           />
-        </>
-      )}
+        )}
 
-      {step === 2 && (
-        <>
-          <p>How should we contact you? Type in your email address.</p>
-
+        {step === 2 && (
           <TextInput
             placeholder="Email address"
             type="email"
@@ -88,8 +94,8 @@ export default function FormPage() {
             onSubmit={next}
             isDisabled={!isStep2Valid}
           />
-        </>
-      )}
+        )}
+      </div>
     </main>
   );
 }

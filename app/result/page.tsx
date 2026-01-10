@@ -37,7 +37,7 @@ export default function ResultPage() {
       </header>
 
       <div className="result_visual">
-        <LottiePlayer animationData={animationData} size={48} />
+        <LottiePlayer animationData={animationData} />
       </div>
 
       <p>
@@ -47,7 +47,7 @@ export default function ResultPage() {
 
       <p>This will take 2–3 minutes.</p>
 
-      <button className="tutorial_cta solid" onClick={handleContinue}>
+      <button className="result_cta solid" onClick={handleContinue}>
         Continue
       </button>
     </main>

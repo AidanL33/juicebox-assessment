@@ -51,7 +51,7 @@ export default function TutorialPage() {
 
       {/* Lottie Animation */}
       <div className="tutorial_visual">
-        <LottiePlayer animationData={animationData} size={160} />
+        <LottiePlayer animationData={animationData} size={400} />
       </div>
 
       {/*Swiper*/}

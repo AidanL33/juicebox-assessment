@@ -8,13 +8,6 @@
   --font-primary: var(--font-bagoss);
 }
 
-/* body {
-  margin: 0;
-  font-family: system-ui, sans-serif;
-  color: var(--color-text);
-  background: var(--color-background);
-} */
-
 html,
 body {
   margin: 0;
